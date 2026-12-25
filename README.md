@@ -1,3 +1,5 @@
+![Zigoka: a 9×9 Go neural network in the browser, without allocating](docs/images/banner.png)
+
 # zigoka
 
 A zero-allocation Zig/WebAssembly engine for the 9×9 Go network of
